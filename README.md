@@ -3,9 +3,15 @@
 ### Soyoun Son 
 
 Data scientist | Applied scientist | AI engineer
- 
+
+Applied scientist working on battery safety, lifetime prediction and physics-informed ML. I build end-to-end pipelines, from feature engineering to statistical, machine learning and deep learning models, and I care most about whether the output changes a decision.
+
+My projects and notes live on my blog: **[soyounson.github.io](https://soyounson.github.io/)**
+
 <p align="center">
-<img src="/images/kelp3.gif" width="450">
+<a href="https://soyounson.github.io/projects/open-battery-data/"><img src="/images/open-battery-data.jpg" width="600" alt="Open Battery Data: where open battery data comes from, on a globe"></a>
+<br>
+<sub><a href="https://soyounson.github.io/projects/open-battery-data/">Open Battery Data</a>: a checked catalogue of open battery datasets on an interactive globe</sub>
 </p>
 
 
