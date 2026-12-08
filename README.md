@@ -2,7 +2,7 @@
 
 ### Soyoun Son 
 
-Data scientist | Applied scientist | AI engineer
+Data scientist | Applied scientist 
 
 Applied scientist working on battery safety, lifetime prediction and physics-informed ML. I build end-to-end pipelines, from feature engineering to statistical, machine learning and deep learning models, and I care most about whether the output changes a decision.
 
