@@ -2,16 +2,16 @@
 
 ### Soyoun Son 
 
-Data scientist | Applied scientist 
+Applied scientist / Data scientist 
 
 Applied scientist working on battery safety, lifetime prediction and physics-informed ML. I build end-to-end pipelines, from feature engineering to statistical, machine learning and deep learning models, and I care most about whether the output changes a decision.
 
 My projects and notes live on my blog: **[soyounson.github.io](https://soyounson.github.io/)**
 
 <p align="center">
-<a href="https://soyounson.github.io/projects/open-battery-data/"><img src="/images/open-battery-data.jpg" width="600" alt="Open Battery Data: where open battery data comes from, on a globe"></a>
+<a href="https://soyounson.github.io/projects/into-the-cell/"><img src="/images/into-the-cell.gif" width="600" alt="Into the Cell: a tiny shuttle's ride through an EV battery"></a>
 <br>
-<sub><a href="https://soyounson.github.io/projects/open-battery-data/">Open Battery Data</a>: a checked catalogue of open battery datasets on an interactive globe</sub>
+<sub><a href="https://soyounson.github.io/projects/into-the-cell/">Into the Cell</a>: a tiny shuttle's ride through an EV battery, from the BMS down to lithium dendrites</sub>
 </p>
 
 
@@ -52,5 +52,5 @@ I am a **data scientist | applied scientist | AI scientist** with extensive expe
 
 + :atom: [Lab work : DeepIGeos](https://github.com/HITLAB-DeepIGeoS/DeepIGeoS)
 
-+ 🌈 [Github blog : Derd](https://soyounson.github.io/)
++ 🌈 [Github blog](https://soyounson.github.io/)
 -->
